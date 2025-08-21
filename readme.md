@@ -1,0 +1,1 @@
+It will print 120, that is, 1*2*3*4*5, inotherwords, 5 factorial.
